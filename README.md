@@ -1,8 +1,12 @@
+![Banner](media-generation-github-banner-0-146af8e0-d5a3-4d44-b11a-25c90d8a6a2c.webp)
+
 # Hi, I'm Shabd Vyas
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 AI Engineer building AI tools and agents with Python.
+
+Currently building: AI tools & agents with Python
 
 - 🏆 Grand Prize Winner — The Times of India AI Bootcamp
 - 🤖 Building AI tools & agents
@@ -14,7 +18,10 @@ AI Engineer building AI tools and agents with Python.
 
 ## Skills
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Artificial Intelligence](https://img.shields.io/badge/Artificial%20Intelligence-412991?style=for-the-badge&logo=openai&logoColor=white)
 
 - Python
 - AI Tools
@@ -22,6 +29,12 @@ AI Engineer building AI tools and agents with Python.
 - Machine Learning
 - Web Development
 - Animation / Motion
+
+## GitHub Stats
+
+![Shabd's GitHub stats](https://github-readme-stats.vercel.app/api?username=shabdvyas&show_icons=true&theme=tokyonight)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=shabdvyas&layout=compact&theme=tokyonight)
 
 ## Achievements
 
