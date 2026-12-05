@@ -2,7 +2,7 @@
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-Junior AI Engineer building AI tools and agents with Python.
+AI Engineer building AI tools and agents with Python.
 
 - 🏆 Grand Prize Winner — The Times of India AI Bootcamp
 - 🤖 Building AI tools & agents
