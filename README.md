@@ -42,6 +42,7 @@ Currently building: AI tools & agents with Python
 
 ## Projects
 
+- [shabd-ai-assistant](https://github.com/shabdvyas/shabd-ai-assistant) — a Python AI assistant with smart chat, text summariser, prompt helper and calculator
 - [Shin Craft Motion](https://shincraftmotion.com) — animation and motion work
 - [Portfolio](https://shabdvyas.in) — my personal website
 - [ai-chatbot-python](https://github.com/shabdvyas/ai-chatbot-python) — a simple Python AI chatbot with a rule-based engine and structure ready for an AI API
