@@ -44,10 +44,10 @@ Currently building: AI tools & agents with Python
 
 ![GitHub Stats](https://readme-typing-svg.herokuapp.com?font=Orbitron&size=28&pause=5000&color=00C853&center=true&vCenter=true&width=600&lines=GitHub+Stats)
 
-![Shabd's GitHub stats](https://github-readme-stats.vercel.app/api?username=shabdvyas&show_icons=true&theme=tokyonight)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=shabdvyas&layout=compact&theme=tokyonight)
+![Shabd's GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shabdvyas&theme=tokyonight)
+![Top Langs](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shabdvyas&theme=tokyonight)
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=shabdvyas&theme=tokyonight)
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=shabdvyas&theme=tokyo-night)
+![Activity Graph](https://ghchart.rshah.org/shabdvyas)
 
 ![Achievements](https://readme-typing-svg.herokuapp.com?font=Lobster&size=28&pause=5000&color=00C853&center=true&vCenter=true&width=600&lines=Achievements)
 
