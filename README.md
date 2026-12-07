@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=00C853&center=true&vCenter=true&width=600&lines=AI+Engineer;Grand+Prize+Winner+%E2%80%94+Times+of+India+AI+Bootcamp;Building+AI+tools+%26+agents)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=00C853&center=true&vCenter=true&width=900&lines=AI+Engineer;Grand+Prize+Winner+%E2%80%94+TOI+AI+Bootcamp;Building+AI+tools+%26+agents)](https://git.io/typing-svg)
 
 ![Profile views](https://komarev.com/ghpvc/?username=shabdvyas&color=00C853&style=flat-square)
 
