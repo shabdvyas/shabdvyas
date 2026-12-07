@@ -10,7 +10,7 @@
 
 ![Profile views](https://komarev.com/ghpvc/?username=shabdvyas&color=00C853&style=flat-square)
 
-![Banner](media-generation-github-banner-0-146af8e0-d5a3-4d44-b11a-25c90d8a6a2c.webp)
+![Banner](media-generation-shabd-github-banner-real-face-0-2f4a17cc-86a9-46a1-80f0-9bdffcfcbbb3.webp)
 
 # Hi, I'm Shabd Vyas
 
