@@ -1,5 +1,7 @@
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=00C853&center=true&vCenter=true&width=600&lines=AI+Engineer;Grand+Prize+Winner+%E2%80%94+Times+of+India+AI+Bootcamp;Building+AI+tools+%26+agents)](https://git.io/typing-svg)
 
+![Profile views](https://komarev.com/ghpvc/?username=shabdvyas&color=00C853&style=flat-square)
+
 ![Banner](media-generation-github-banner-0-146af8e0-d5a3-4d44-b11a-25c90d8a6a2c.webp)
 
 # Hi, I'm Shabd Vyas
@@ -36,14 +38,8 @@ Currently building: AI tools & agents with Python
 
 ![Shabd's GitHub stats](https://github-readme-stats.vercel.app/api?username=shabdvyas&show_icons=true&theme=tokyonight)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=shabdvyas&layout=compact&theme=tokyonight)
-
-## Animated
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/shabdvyas/shabdvyas/blob/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/shabdvyas/shabdvyas/blob/output/github-snake.svg">
-  <img alt="GitHub contribution grid snake animation" src="https://github.com/shabdvyas/shabdvyas/blob/output/github-snake.svg">
-</picture>
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=shabdvyas&theme=tokyonight)
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=shabdvyas&theme=tokyo-night)
 
 ## Achievements
 
