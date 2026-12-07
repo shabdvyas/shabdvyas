@@ -1,4 +1,8 @@
-![Hello](https://readme-typing-svg.herokuapp.com?font=Great+Vibes&size=60&pause=5000&color=00C853&center=true&vCenter=true&width=600&lines=Hello)
+<br>
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Great+Vibes&size=60&pause=5000&color=00C853&center=true&vCenter=true&width=600&lines=Hello" alt="Hello">
+</p>
 
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=1a1b27&height=200&section=header&text=Shabd%20Vyas&fontSize=50&fontColor=ffffff)
 
