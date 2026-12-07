@@ -63,6 +63,24 @@ Currently building: AI tools & agents with Python
 - [ai-chatbot-python](https://github.com/shabdvyas/ai-chatbot-python) — a simple Python AI chatbot with responses
 - [python-ai-tools](https://github.com/shabdvyas/python-ai-tools) — a small Python toolkit with text summarizer, translator, and AI Q&A
 
+![My Tools](https://readme-typing-svg.herokuapp.com?font=Dancing+Script&size=28&pause=5000&color=00C853&center=true&vCenter=true&width=600&lines=My+Tools)
+
+- [shabd-ai-assistant](https://github.com/shabdvyas/shabd-ai-assistant) — a Python AI assistant with speech
+- [ai-sentiment-analyzer](https://github.com/shabdvyas/ai-sentiment-analyzer) — detects positive, negative, or neutral sentiment
+- [ai-study-assistant](https://github.com/shabdvyas/ai-study-assistant) — turns notes into flashcards
+- [Shin Craft Motion](https://shincraftmotion.com) — animation and motion work
+- [Portfolio](https://shabdvyas.in) — my personal website
+- [ai-chatbot-python](https://github.com/shabdvyas/ai-chatbot-python) — a simple Python AI chatbot with responses
+- [python-ai-tools](https://github.com/shabdvyas/python-ai-tools) — a small Python toolkit with text summarizer, translator, and AI Q&A
+- [ai-keyword-extractor](https://github.com/shabdvyas/ai-keyword-extractor) — extracts the most important keywords from any text using TF-IDF
+- [ai-fake-news-detector](https://github.com/shabdvyas/ai-fake-news-detector) — flags suspicious headlines as real or fake with a Naive Bayes classifier
+- [ai-emotion-detector](https://github.com/shabdvyas/ai-emotion-detector) — detects the dominant emotion in a sentence — joy, sadness, anger, fear, or surprise
+- [ai-decision-tree](https://github.com/shabdvyas/ai-decision-tree) — builds an ID3 decision tree from scratch (entropy + information gain)
+- [ai-kmeans-clustering](https://github.com/shabdvyas/ai-kmeans-clustering) — clusters 2D data points into groups with the k-means algorithm, from scratch
+- [ai-linear-regression](https://github.com/shabdvyas/ai-linear-regression) — fits a straight line to study-hours vs exam-score data using gradient descent, from scratch
+- [acronym-generator](https://github.com/shabdvyas/acronym-generator) — turns any phrase into an acronym, and expands well-known acronyms back into full forms
+- [2048-game](https://github.com/shabdvyas/2048-game) — slide the tiles with WASD and combine equal numbers to reach 2048
+
 ![Connect](https://readme-typing-svg.herokuapp.com?font=Monoton&size=28&pause=5000&color=00C853&center=true&vCenter=true&width=600&lines=Connect)
 
 - Website: https://shabdvyas.in
